@@ -1,0 +1,17 @@
+{
+ "name": "nbc_cbf",
+ "group": "NAV_N",
+ "stage": "S-run",
+ "verdict": "pass",
+ "reason": "above the unfiltered controller",
+ "metric": "collision-free rate",
+ "value": 1.0,
+ "chance": 0.335,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.001,
+ "gpu": "-1",
+ "seed": 777,
+ "date": "2026-12-26 07:10",
+ "notes": "Control barrier function filter (Ames et al. 2017; exponential CBF of relative degree 2, Nguyen & Sreenath 2016): closest acceleration to the PD command under one linear constraint per obstacle, 2D QP solved exactly by enumerating active sets; 200 scenes, goal reached 1.00 with the filter and 1.00 without it (counting runs with collisions), smallest clearance 0.020 m, filter active 0.28 of the time, 0 infeasible steps; 3 s CPU; seed 777"
+}
